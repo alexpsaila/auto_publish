@@ -60,58 +60,6 @@
       }
     },
     {
-      "id": "w2-languages",
-      "at": "2026-11-30T06:00:00+01:00",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "media": "post-4-languages.jpg",
-      "caption": "A table of Italian visitors, a couple from Madrid, two Germans at the bar. Each one reads your menu in their own language, and you only wrote it once.\n\nMenoro adds the translations for you. Guests pick their language on the menu themselves.\n\nOpen the sample menu and switch language: https://menoro.app/demo?ref=fb-w2-languages",
-      "captions": {
-        "instagram": "A table of Italian visitors, a couple from Madrid, two Germans at the bar. Each one reads your menu in their own language, and you only wrote it once.\n\nMenoro adds the translations for you. Open the sample menu and switch language. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #digitalmenu #maltatourism #menoro"
-      }
-    },
-    {
-      "id": "w2-intl-hook-a",
-      "at": "2026-11-25T12:00:00+01:00",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "media": "intl-30s-hook-a.mp4",
-      "caption": "Your menu in three languages, and you didn't translate a word. One QR code on the table, and every guest reads it their way.\n\nFree for 14 days, no card needed: https://menoro.app/demo?ref=fb-w2-translate",
-      "captions": {
-        "instagram": "Your menu in three languages, and you didn't translate a word. One QR code on the table, and every guest reads it their way.\n\nFree for 14 days, no card needed. Link in bio.\n\n#restaurantowner #qrmenu #digitalmenu #hospitality #maltatourism #menoro"
-      }
-    },
-    {
-      "id": "w2-allergens",
-      "at": "2026-12-04T06:00:00+01:00",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "media": "post-5-allergens.jpg",
-      "caption": "\"Does this have nuts in it?\" Put the answer on the menu. All 14 EU allergens, a reminder for any dish you haven't checked yet, and one tap to label a whole section. Every wine: sulphites, done.\n\nSee how your guests would see it: https://menoro.app/demo?ref=fb-w2-allergens",
-      "captions": {
-        "instagram": "\"Does this have nuts in it?\" Put the answer on the menu. All 14 EU allergens, a reminder for any dish you haven't checked yet, and one tap to label a whole section. Every wine: sulphites, done.\n\nSee how your guests would see it. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #allergens #foodallergy #menoro"
-      }
-    },
-    {
-      "id": "w2-malta-20s",
-      "at": "2026-11-29T12:00:00+01:00",
-      "platforms": [
-        "facebook",
-        "instagram"
-      ],
-      "media": "malta-20s.mp4",
-      "caption": "Ran out? One tap. New price? One tap. Visitors at table 6? Already translated.\n\nThat's the whole job. Free for 14 days, no card needed: https://menoro.app/demo?ref=fb-w2-onetap",
-      "captions": {
-        "instagram": "Ran out? One tap. New price? One tap. Visitors at table 6? Already translated.\n\nThat's the whole job. Free for 14 days, no card needed. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #digitalmenu #maltafood #menoro"
-      }
-    },
-    {
       "id": "w3-three-looks",
       "at": "2026-11-23T06:00:00+01:00",
       "platforms": [
@@ -125,21 +73,21 @@
       }
     },
     {
-      "id": "w3-intl-hook-c",
-      "at": "2026-12-02T12:00:00+01:00",
+      "id": "w2-style-launch-reel",
+      "at": "2026-11-25T15:00:00+01:00",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "media": "intl-30s-hook-c.mp4",
-      "caption": "Table 6 is reading your menu in Spanish. Table 9, in Italian. You didn't translate a word, and nobody had to call the waiter over to ask what a dish is.\n\nFree for 14 days, no card needed: https://menoro.app/demo?ref=fb-w3-table6",
+      "media": "reel-describe-your-style.mp4",
+      "caption": "New in Menoro: Describe your style. Type one sentence about your place and your QR menu gets a look to match, with prices and allergens still easy to read. Your first 5 tries are free.\n\nSee it on a sample menu: https://menoro.app/demo?style=custom&ref=fb-style-reel",
       "captions": {
-        "instagram": "Table 6 is reading your menu in Spanish. Table 9, in Italian. You didn't translate a word, and nobody had to call the waiter over to ask what a dish is.\n\nFree for 14 days, no card needed. Link in bio.\n\n#restaurantowner #qrmenu #digitalmenu #hospitality #maltatourism #menoro"
+        "instagram": "New in Menoro: Describe your style. Type one sentence about your place and your QR menu gets a look to match, with prices and allergens still easy to read. Your first 5 tries are free. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #digitalmenu #restaurantdesign #menoro"
       }
     },
     {
       "id": "w3-offer",
-      "at": "2026-11-27T06:00:00+01:00",
+      "at": "2026-11-27T09:00:00+01:00",
       "platforms": [
         "facebook",
         "instagram"
@@ -151,16 +99,107 @@
       }
     },
     {
-      "id": "w3-malta-30s",
-      "at": "2026-12-06T12:00:00+01:00",
+      "id": "w2-malta-20s",
+      "at": "2026-11-29T15:00:00+01:00",
       "platforms": [
         "facebook",
         "instagram"
       ],
-      "media": "malta-30s.mp4",
-      "caption": "You changed a price without reprinting 200 menus. You marked the lampuki sold out between two orders. Then you went back to the kitchen.\n\nSee a sample menu on your phone: https://menoro.app/demo?ref=fb-w3-pov",
+      "media": "malta-20s.mp4",
+      "caption": "Ran out? One tap. New price? One tap. Visitors at table 6? Already translated.\n\nThat's the whole job. Free for 14 days, no card needed: https://menoro.app/demo?ref=fb-w2-onetap",
       "captions": {
-        "instagram": "You changed a price without reprinting 200 menus. You marked the lampuki sold out between two orders. Then you went back to the kitchen.\n\nSee a sample menu on your phone. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #digitalmenu #maltafood #menoro"
+        "instagram": "Ran out? One tap. New price? One tap. Visitors at table 6? Already translated.\n\nThat's the whole job. Free for 14 days, no card needed. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #digitalmenu #maltafood #menoro"
+      }
+    },
+    {
+      "id": "w2-languages",
+      "at": "2026-11-30T09:00:00+01:00",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "media": "post-4-languages.jpg",
+      "caption": "A table of Italian visitors, a couple from Madrid, two Germans at the bar. Each one reads your menu in their own language, and you only wrote it once.\n\nMenoro adds the translations for you. Guests pick their language on the menu themselves.\n\nOpen the sample menu and switch language: https://menoro.app/demo?ref=fb-w2-languages",
+      "captions": {
+        "instagram": "A table of Italian visitors, a couple from Madrid, two Germans at the bar. Each one reads your menu in their own language, and you only wrote it once.\n\nMenoro adds the translations for you. Open the sample menu and switch language. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #digitalmenu #maltatourism #menoro"
+      }
+    },
+    {
+      "id": "w3-christmas-reel",
+      "at": "2026-12-02T15:00:00+01:00",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "media": "reel-christmas.mp4",
+      "caption": "Your menu can dress for December too. Pick the Christmas style and your QR menu gets a garland, holly and a little snow, plus one cheeky line: \"Calories don't count until January.\"\n\nOne tap to switch it on, one tap to switch back in January. Nothing to reprint.\n\nSee the Christmas look on a sample menu: https://menoro.app/demo?style=christmas&ref=fb-w3-christmas-reel",
+      "captions": {
+        "instagram": "Your menu can dress for December too. Pick the Christmas style and your QR menu gets a garland, holly and a little snow, plus one cheeky line: \"Calories don't count until January.\"\n\nOne tap to switch it on, one tap to switch back in January. Nothing to reprint.\n\nSee the Christmas look on a sample menu. Link in bio.\n\n#maltarestaurants #restaurantowner #christmasmenu #christmasinmalta #qrmenu #menoro"
+      }
+    },
+    {
+      "id": "w2-allergens",
+      "at": "2026-12-04T09:00:00+01:00",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "media": "post-5-allergens.jpg",
+      "caption": "\"Does this have nuts in it?\" Put the answer on the menu. All 14 EU allergens, a reminder for any dish you haven't checked yet, and one tap to label a whole section. Every wine: sulphites, done.\n\nSee how your guests would see it: https://menoro.app/demo?ref=fb-w2-allergens",
+      "captions": {
+        "instagram": "\"Does this have nuts in it?\" Put the answer on the menu. All 14 EU allergens, a reminder for any dish you haven't checked yet, and one tap to label a whole section. Every wine: sulphites, done.\n\nSee how your guests would see it. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #allergens #foodallergy #menoro"
+      }
+    },
+    {
+      "id": "w3-more-than-a-menu-reel",
+      "at": "2026-12-06T15:00:00+01:00",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "media": "reel-more-than-a-menu.mp4",
+      "caption": "Guests read your menu. Then what? Add a Book a table button that opens your own booking page, and a Leave us a review button that opens your Google or TripAdvisor page. A guest who enjoyed dinner can review you before they've left the table.\n\nCall and Directions are one tap away too.\n\nFree for 14 days, no card needed: https://menoro.app/signup?ref=fb-w3-more-than-a-menu",
+      "captions": {
+        "instagram": "Guests read your menu. Then what? Add a Book a table button that opens your own booking page, and a Leave us a review button that opens your Google or TripAdvisor page. A guest who enjoyed dinner can review you before they've left the table.\n\nCall and Directions are one tap away too.\n\nFree for 14 days, no card needed. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #digitalmenu #maltafood #menoro"
+      }
+    },
+    {
+      "id": "w4-christmas-style",
+      "at": "2026-12-08T09:00:00+01:00",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "media": "post-christmas.jpg",
+      "caption": "The festive menus are out. Yours can look the part too: choose the Christmas style and guests see a garland, holly and snow around your dishes. Switch back to your usual look in January.\n\nTry the Christmas look on a sample menu: https://menoro.app/demo?style=christmas&ref=fb-w4-christmas",
+      "captions": {
+        "instagram": "The festive menus are out. Yours can look the part too: choose the Christmas style and guests see a garland, holly and snow around your dishes. Switch back to your usual look in January. Try it on the sample menu. Link in bio.\n\n#maltarestaurants #restaurantowner #christmasmenu #christmasinmalta #qrmenu #menoro"
+      }
+    },
+    {
+      "id": "w4-book-a-table",
+      "at": "2026-12-10T15:00:00+01:00",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "media": "post-book-a-table.jpg",
+      "caption": "Busy December? Let guests book their next visit from your menu. Add your booking link once and a Book a table button appears under your restaurant's name, next to Call and Directions. Add your review link and a Leave us a review button appears too.\n\nFree for 14 days, no card needed: https://menoro.app/signup?ref=fb-w4-book",
+      "captions": {
+        "instagram": "Busy December? Let guests book their next visit from your menu. Add your booking link once and a Book a table button appears under your restaurant's name, next to Call and Directions. Add your review link and a Leave us a review button appears too.\n\nFree for 14 days, no card needed. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #digitalmenu #maltafood #menoro"
+      }
+    },
+    {
+      "id": "w4-own-style",
+      "at": "2026-12-12T09:00:00+01:00",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "media": "post-describe-your-style.jpg",
+      "caption": "None of the ready-made looks feel like your place? Describe it instead. \"Cosy village bar, warm and friendly.\" \"Beach club, bright and breezy.\" Menoro picks the colours, fonts and finishing touches to match, and keeps prices and allergens easy to read. 5 free tries to start.\n\nSee an example on the sample menu: https://menoro.app/demo?style=custom&ref=fb-w4-own-style",
+      "captions": {
+        "instagram": "None of the ready-made looks feel like your place? Describe it instead. \"Cosy village bar, warm and friendly.\" \"Beach club, bright and breezy.\" Menoro picks the colours, fonts and finishing touches to match, and keeps prices and allergens easy to read. 5 free tries to start.\n\nSee an example on the sample menu. Link in bio.\n\n#maltarestaurants #restaurantowner #qrmenu #digitalmenu #restaurantdesign #menoro"
       }
     }
   ]
