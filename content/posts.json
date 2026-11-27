@@ -203,6 +203,19 @@
       }
     },
     {
+      "id": "d1-allergens",
+      "at": "2026-12-14T09:00:00+01:00",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "media": "post-allergens-v2.jpg",
+      "caption": "Christmas tables are big tables, and big tables bring allergy questions. With Menoro, guests filter your menu themselves: tap what they can't eat and those dishes disappear. Dishes list their allergens in words, from the 14 EU allergens, and your menu still asks guests to tell your staff about any allergy.\n\nTry the filter on a sample menu: https://menoro.app/demo?ref=fb-dec-allergens",
+      "captions": {
+        "instagram": "Christmas tables are big tables, and big tables bring allergy questions. With Menoro, guests filter your menu themselves: tap what they can't eat and those dishes disappear. Dishes list their allergens in words, from the 14 EU allergens, and your menu still asks guests to tell your staff about any allergy.\n\nTry the filter on a sample menu. Link in bio.\n\n#maltarestaurants #restaurantowner #allergens #qrmenu #digitalmenu #menoro"
+      }
+    },
+    {
       "id": "d1-merry-christmas",
       "at": "2026-12-22T09:00:00+01:00",
       "platforms": [
